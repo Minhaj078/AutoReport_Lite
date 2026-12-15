@@ -1,0 +1,12 @@
+pydantic<3,>=2
+openpyxl<4,>=3.1
+psycopg[binary]<4,>=3.2
+python-dotenv<2,>=1
+alembic<2,>=1.14
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart
+httpx
+
+[dev]
+pytest>=8

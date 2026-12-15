@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: auto-reports-lite
+Version: 0.1.0
+Summary: Sales data ingestion and automated reporting
+Requires-Python: >=3.10
+Requires-Dist: pydantic<3,>=2
+Requires-Dist: openpyxl<4,>=3.1
+Requires-Dist: psycopg[binary]<4,>=3.2
+Requires-Dist: python-dotenv<2,>=1
+Requires-Dist: alembic<2,>=1.14
+Requires-Dist: fastapi>=0.115
+Requires-Dist: uvicorn[standard]>=0.30
+Requires-Dist: python-multipart
+Requires-Dist: httpx
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"

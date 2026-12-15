@@ -1,0 +1,610 @@
+{
+ "client": "northwind",
+ "month": "2026-02",
+ "orders": [
+  {
+   "id": "NO-020001",
+   "date": "2026-02-08",
+   "item": {
+    "sku": "NW-311",
+    "name": "LED bulb pack"
+   },
+   "region": "East",
+   "quantity": "6",
+   "price": "₹399"
+  },
+  {
+   "id": "NO-020002",
+   "date": "2026-02-07",
+   "item": {
+    "sku": "NW-310",
+    "name": "Desk lamp"
+   },
+   "region": "South",
+   "quantity": "6",
+   "price": "₹1,250"
+  },
+  {
+   "id": "NO-020003",
+   "date": "2026-02-19",
+   "item": {
+    "sku": "NW-311",
+    "name": "LED bulb pack"
+   },
+   "region": "West",
+   "quantity": "2",
+   "price": "₹399"
+  },
+  {
+   "id": "NO-020004",
+   "date": "2026-02-26",
+   "item": {
+    "sku": "NW-310",
+    "name": "Desk lamp"
+   },
+   "region": "West",
+   "quantity": "2",
+   "price": "₹1,250"
+  },
+  {
+   "id": "NO-020005",
+   "date": "2026-02-04",
+   "item": {
+    "sku": "NW-100",
+    "name": "Steel bottle 1L"
+   },
+   "region": "West",
+   "quantity": "3",
+   "price": "₹450"
+  },
+  {
+   "id": "NO-020006",
+   "date": "2026-02-14",
+   "item": {
+    "sku": "NW-310",
+    "name": "Desk lamp"
+   },
+   "region": "West",
+   "quantity": "two",
+   "price": "₹1,250"
+  },
+  {
+   "id": "NO-020007",
+   "date": "2026-02-22",
+   "item": {
+    "sku": "NW-100",
+    "name": "Steel bottle 1L"
+   },
+   "region": "North",
+   "quantity": "1",
+   "price": "₹450"
+  },
+  {
+   "id": "NO-020008",
+   "date": "2026-02-24",
+   "item": {
+    "sku": "NW-310",
+    "name": "Desk lamp"
+   },
+   "region": "East",
+   "quantity": "1",
+   "price": "₹1,250"
+  },
+  {
+   "id": "NO-020009",
+   "date": "2026-02-07",
+   "item": {
+    "sku": "NW-101",
+    "name": "Lunch box"
+   },
+   "region": "South",
+   "quantity": "5",
+   "price": "₹320"
+  },
+  {
+   "id": "NO-020010",
+   "date": "2026-02-05",
+   "item": {
+    "sku": "NW-310",
+    "name": "Desk lamp"
+   },
+   "region": "West",
+   "quantity": "2",
+   "price": null
+  },
+  {
+   "id": "NO-020011",
+   "date": "2026-02-15",
+   "item": {
+    "sku": "NW-205",
+    "name": "Yoga mat"
+   },
+   "region": "South",
+   "quantity": "1",
+   "price": "₹899"
+  },
+  {
+   "id": "NO-020012",
+   "date": "2026-02-26",
+   "item": {
+    "sku": "NW-310",
+    "name": "Desk lamp"
+   },
+   "region": "North",
+   "quantity": "1",
+   "price": "₹1,250"
+  },
+  {
+   "id": "NO-020013",
+   "date": "2026-02-18",
+   "item": {
+    "sku": "NW-420",
+    "name": "Backpack"
+   },
+   "region": "North",
+   "quantity": "1",
+   "price": "₹1,499"
+  },
+  {
+   "id": "NO-020014",
+   "date": "2026-02-06",
+   "item": {
+    "sku": "NW-101",
+    "name": "Lunch box"
+   },
+   "region": "West",
+   "quantity": "4",
+   "price": "₹320"
+  },
+  {
+   "id": "NO-020015",
+   "date": "2026-02-07",
+   "item": {
+    "sku": "NW-310",
+    "name": "Desk lamp"
+   },
+   "region": "Central",
+   "quantity": "1",
+   "price": "₹1,250"
+  },
+  {
+   "id": "NO-020016",
+   "date": "2026-02-13",
+   "item": {
+    "sku": "NW-101",
+    "name": "Lunch box"
+   },
+   "region": "North",
+   "quantity": "4",
+   "price": "₹320"
+  },
+  {
+   "id": "NO-020017",
+   "date": "2026-02-26",
+   "item": {
+    "sku": "NW-205",
+    "name": "Yoga mat"
+   },
+   "region": "West",
+   "quantity": "3",
+   "price": "₹899"
+  },
+  {
+   "id": "NO-020018",
+   "date": "2026-02-23",
+   "item": {
+    "sku": "NW-310",
+    "name": "Desk lamp"
+   },
+   "region": "West",
+   "quantity": "2",
+   "price": "₹1,250"
+  },
+  {
+   "id": "NO-020019",
+   "date": "2026-02-10",
+   "item": {
+    "sku": "NW-101",
+    "name": "Lunch box"
+   },
+   "region": "South",
+   "quantity": "1",
+   "price": "₹320"
+  },
+  {
+   "id": "NO-020020",
+   "date": "2026-02-24",
+   "item": {
+    "sku": "NW-311",
+    "name": "LED bulb pack"
+   },
+   "region": "North",
+   "quantity": "6",
+   "price": "₹399"
+  },
+  {
+   "id": "NO-020021",
+   "item": {
+    "sku": "NW-205",
+    "name": "Yoga mat"
+   },
+   "region": "North",
+   "quantity": "5",
+   "price": "₹899"
+  },
+  {
+   "id": "NO-020022",
+   "date": "2026-02-17",
+   "item": {
+    "sku": "NW-310",
+    "name": "Desk lamp"
+   },
+   "region": "South",
+   "quantity": "1",
+   "price": "₹1,250"
+  },
+  {
+   "id": "NO-020023",
+   "date": "2026-02-03",
+   "item": {
+    "sku": "NW-311",
+    "name": "LED bulb pack"
+   },
+   "region": "South",
+   "quantity": "1",
+   "price": "₹399"
+  },
+  {
+   "id": "NO-020024",
+   "date": "2026-02-03",
+   "item": {
+    "sku": "NW-311",
+    "name": "LED bulb pack"
+   },
+   "region": "South",
+   "quantity": "4",
+   "price": "₹399"
+  },
+  {
+   "id": "NO-020025",
+   "date": "2026-02-19",
+   "item": {
+    "sku": "NW-100",
+    "name": "Steel bottle 1L"
+   },
+   "region": "South",
+   "quantity": "5",
+   "price": "₹450"
+  },
+  {
+   "id": "NO-020026",
+   "date": "2026-02-02",
+   "item": {
+    "sku": "NW-311",
+    "name": "LED bulb pack"
+   },
+   "region": "North",
+   "quantity": "4",
+   "price": "₹399"
+  },
+  {
+   "id": "NO-020027",
+   "date": "2026-02-19",
+   "item": {
+    "sku": "NW-420",
+    "name": "Backpack"
+   },
+   "region": "East",
+   "quantity": "3",
+   "price": "₹1,499"
+  },
+  {
+   "id": "NO-020028",
+   "date": "2026-02-22",
+   "item": {
+    "sku": "NW-101",
+    "name": "Lunch box"
+   },
+   "region": "East",
+   "quantity": "2",
+   "price": "₹320"
+  },
+  {
+   "id": "NO-020029",
+   "date": "2026-02-13",
+   "item": {
+    "sku": "NW-205",
+    "name": "Yoga mat"
+   },
+   "region": "South",
+   "quantity": "6",
+   "price": "₹899"
+  },
+  {
+   "id": "NO-020030",
+   "date": "2026-02-10",
+   "item": {
+    "sku": "NW-420",
+    "name": "Backpack"
+   },
+   "region": "West",
+   "quantity": "3",
+   "price": "₹1,499"
+  },
+  {
+   "id": "NO-020031",
+   "date": "2026-02-01",
+   "item": {
+    "sku": "NW-100",
+    "name": "Steel bottle 1L"
+   },
+   "region": "West",
+   "quantity": "5",
+   "price": "₹450"
+  },
+  {
+   "id": "NO-020032",
+   "date": "2026-02-04",
+   "item": {
+    "sku": "NW-311",
+    "name": "LED bulb pack"
+   },
+   "region": "North",
+   "quantity": "5",
+   "price": "₹399"
+  },
+  {
+   "id": "NO-020033",
+   "date": "2026-02-17",
+   "item": {
+    "sku": "NW-101",
+    "name": "Lunch box"
+   },
+   "region": "East",
+   "quantity": "2",
+   "price": "₹320"
+  },
+  {
+   "id": "NO-020034",
+   "date": "2026-02-03",
+   "item": {
+    "sku": "NW-205",
+    "name": "Yoga mat"
+   },
+   "region": "South",
+   "quantity": "3",
+   "price": "₹899"
+  },
+  {
+   "id": "NO-020035",
+   "date": "2026-02-06",
+   "item": {
+    "sku": "NW-205",
+    "name": "Yoga mat"
+   },
+   "region": "West",
+   "quantity": "5",
+   "price": "₹899"
+  },
+  {
+   "id": "NO-020036",
+   "date": "2026-02-10",
+   "item": {
+    "sku": "NW-420",
+    "name": "Backpack"
+   },
+   "region": "North",
+   "quantity": "6",
+   "price": "₹1,499"
+  },
+  {
+   "id": "NO-020037",
+   "date": "2026-02-10",
+   "item": {
+    "sku": "NW-311",
+    "name": "LED bulb pack"
+   },
+   "region": "North",
+   "quantity": "2",
+   "price": "₹399"
+  },
+  {
+   "id": "NO-020038",
+   "date": "2026-02-04",
+   "item": {
+    "sku": "NW-205",
+    "name": "Yoga mat"
+   },
+   "region": "North",
+   "quantity": "6",
+   "price": "₹899"
+  },
+  {
+   "id": "NO-020039",
+   "date": "2026-02-05",
+   "item": {
+    "sku": "NW-311",
+    "name": "LED bulb pack"
+   },
+   "region": "East",
+   "quantity": "3",
+   "price": "₹399"
+  },
+  {
+   "id": "NO-020040",
+   "date": "2026-02-07",
+   "item": {
+    "sku": "NW-311",
+    "name": "LED bulb pack"
+   },
+   "region": "East",
+   "quantity": "2",
+   "price": "₹399"
+  },
+  {
+   "id": "NO-020041",
+   "date": "2026-02-21",
+   "item": {
+    "sku": "NW-420",
+    "name": "Backpack"
+   },
+   "region": "East",
+   "quantity": "5",
+   "price": "₹1,499"
+  },
+  {
+   "id": "NO-020042",
+   "date": "2026-02-09",
+   "item": {
+    "sku": "NW-310",
+    "name": "Desk lamp"
+   },
+   "region": "North",
+   "quantity": "1",
+   "price": "₹1,250"
+  },
+  {
+   "id": "NO-020043",
+   "date": "2026-02-14",
+   "item": {
+    "sku": "NW-420",
+    "name": "Backpack"
+   },
+   "region": "East",
+   "quantity": "1",
+   "price": "₹1,499"
+  },
+  {
+   "id": "NO-020044",
+   "date": "2026-02-11",
+   "item": {
+    "sku": "NW-100",
+    "name": "Steel bottle 1L"
+   },
+   "region": "South",
+   "quantity": "6",
+   "price": "₹450"
+  },
+  {
+   "id": "NO-020045",
+   "date": "2026-02-06",
+   "item": {
+    "sku": "NW-205",
+    "name": "Yoga mat"
+   },
+   "region": "West",
+   "quantity": "5",
+   "price": "₹899"
+  },
+  {
+   "id": "NO-020046",
+   "date": "2026-02-14",
+   "item": {
+    "sku": "NW-420",
+    "name": "Backpack"
+   },
+   "region": "North",
+   "quantity": "1",
+   "price": "₹1,499"
+  },
+  {
+   "id": "NO-020047",
+   "date": "2026-02-23",
+   "item": {
+    "sku": "NW-100",
+    "name": "Steel bottle 1L"
+   },
+   "region": "South",
+   "quantity": "5",
+   "price": "₹450"
+  },
+  {
+   "id": "NO-020048",
+   "date": "2026-02-27",
+   "item": {
+    "sku": "NW-100",
+    "name": "Steel bottle 1L"
+   },
+   "region": "East",
+   "quantity": "5",
+   "price": "₹450"
+  },
+  {
+   "id": "NO-020049",
+   "date": "2026-02-05",
+   "item": {
+    "sku": "NW-311",
+    "name": "LED bulb pack"
+   },
+   "region": "West",
+   "quantity": "2",
+   "price": "₹399"
+  },
+  {
+   "id": "NO-020050",
+   "date": "2026-02-10",
+   "item": {
+    "sku": "NW-100",
+    "name": "Steel bottle 1L"
+   },
+   "region": "East",
+   "quantity": "1",
+   "price": "₹450"
+  },
+  {
+   "id": "NO-020051",
+   "date": "2026-02-07",
+   "item": {
+    "sku": "NW-205",
+    "name": "Yoga mat"
+   },
+   "region": "South",
+   "quantity": "6",
+   "price": "₹899"
+  },
+  {
+   "id": "NO-020052",
+   "date": "2026-02-12",
+   "item": {
+    "sku": "NW-100",
+    "name": "Steel bottle 1L"
+   },
+   "region": "West",
+   "quantity": "5",
+   "price": "₹450"
+  },
+  {
+   "id": "NO-020053",
+   "date": "2026-02-05",
+   "item": {
+    "sku": "NW-420",
+    "name": "Backpack"
+   },
+   "region": "South",
+   "quantity": "2",
+   "price": "₹1,499"
+  },
+  {
+   "id": "NO-020054",
+   "date": "2026-02-14",
+   "item": {
+    "sku": "NW-101",
+    "name": "Lunch box"
+   },
+   "region": "North",
+   "quantity": "2",
+   "price": "₹320"
+  },
+  {
+   "id": "NO-020055",
+   "date": "2026-02-11",
+   "item": {
+    "sku": "NW-420",
+    "name": "Backpack"
+   },
+   "region": "West",
+   "quantity": "6",
+   "price": "₹1,499"
+  }
+ ]
+}

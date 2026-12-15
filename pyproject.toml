@@ -1,0 +1,32 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto-reports-lite"
+version = "0.1.0"
+description = "Sales data ingestion and automated reporting"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2,<3",
+    "openpyxl>=3.1,<4",
+    "psycopg[binary]>=3.2,<4",
+    "python-dotenv>=1,<2",
+    "alembic>=1.14,<2",
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "python-multipart",
+    "httpx"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,249 @@
+{
+    "client": "kaveri",
+    "month": "2026-03",
+    "orders": [
+        {
+            "order_id": "KA-030001",
+            "order_date": "2026-03-17",
+            "sku": "KF-07",
+            "product": "Rice flour 1kg",
+            "region": "Coimbatore",
+            "qty": 4,
+            "unit_price": 95
+        },
+        {
+            "order_id": "KA-030002",
+            "order_date": "2026-03-16",
+            "sku": "KF-09",
+            "product": "Ghee 500ml",
+            "region": "Bengaluru",
+            "qty": 4,
+            "unit_price": 560
+        },
+        {
+            "order_id": "KA-030003",
+            "order_date": "2026-03-05",
+            "sku": "KF-12",
+            "product": "Pickle combo",
+            "region": "Madurai",
+            "qty": 2,
+            "unit_price": 340
+        },
+        {
+            "order_id": "KA-030004",
+            "order_date": "2026-03-17",
+            "sku": "KF-12",
+            "product": "Pickle combo",
+            "region": "Bengaluru",
+            "qty": 1,
+            "unit_price": 340
+        },
+        {
+            "order_id": "KA-030005",
+            "order_date": "2026-03-25",
+            "sku": "KF-07",
+            "product": "Rice flour 1kg",
+            "region": "Madurai",
+            "qty": 3,
+            "unit_price": 95
+        },
+        {
+            "order_id": "KA-030006",
+            "order_date": "2026-03-09",
+            "sku": "KF-12",
+            "product": "Pickle combo",
+            "region": "Chennai",
+            "qty": 3,
+            "unit_price": 340
+        },
+        {
+            "order_id": "KA-030007",
+            "order_date": "2026-03-27",
+            "sku": "KF-07",
+            "product": "Rice flour 1kg",
+            "region": "Madurai",
+            "qty": 2,
+            "unit_price": 95
+        },
+        {
+            "order_id": "KA-030008",
+            "order_date": "2026-03-18",
+            "sku": "KF-09",
+            "product": "Ghee 500ml",
+            "region": "Madurai",
+            "qty": 3,
+            "unit_price": 560
+        },
+        {
+            "order_id": "KA-030009",
+            "order_date": "2026-03-18",
+            "sku": "KF-07",
+            "product": "Rice flour 1kg",
+            "region": "Madurai",
+            "qty": 4,
+            "unit_price": 95
+        },
+        {
+            "order_id": "KA-030010",
+            "order_date": "2026-03-28",
+            "sku": "KF-07",
+            "product": "Rice flour 1kg",
+            "region": "Bengaluru",
+            "qty": 6,
+            "unit_price": 95
+        },
+        {
+            "order_id": "KA-030011",
+            "order_date": "2026-03-19",
+            "sku": "KF-02",
+            "product": "Masala chai 250g",
+            "region": "Madurai",
+            "qty": 2,
+            "unit_price": 210
+        },
+        {
+            "order_id": "KA-030012",
+            "order_date": "2026-03-02",
+            "sku": "KF-09",
+            "product": "Ghee 500ml",
+            "region": "Coimbatore",
+            "qty": 6,
+            "unit_price": 560
+        },
+        {
+            "order_id": "KA-030013",
+            "order_date": "2026-03-23",
+            "sku": "KF-09",
+            "product": "Ghee 500ml",
+            "region": "Madurai",
+            "qty": 4,
+            "unit_price": 560
+        },
+        {
+            "order_id": "KA-030014",
+            "order_date": "2026-03-16",
+            "sku": "KF-02",
+            "product": "Masala chai 250g",
+            "region": "Chennai",
+            "qty": 2,
+            "unit_price": 210
+        },
+        {
+            "order_id": "KA-030015",
+            "order_date": "2026-03-19",
+            "sku": "KF-12",
+            "product": "Pickle combo",
+            "region": "Coimbatore",
+            "qty": 1,
+            "unit_price": 340
+        },
+        {
+            "order_id": "KA-030016",
+            "order_date": "2026-03-04",
+            "sku": "KF-09",
+            "product": "Ghee 500ml",
+            "region": "Madurai",
+            "qty": 1,
+            "unit_price": 560
+        },
+        {
+            "order_id": "KA-030017",
+            "order_date": "2026-03-14",
+            "sku": "KF-02",
+            "product": "Masala chai 250g",
+            "region": "Bengaluru",
+            "qty": 1,
+            "unit_price": 210
+        },
+        {
+            "order_id": "KA-030018",
+            "order_date": "2026-03-26",
+            "sku": "KF-09",
+            "product": "Ghee 500ml",
+            "region": "Coimbatore",
+            "qty": 3,
+            "unit_price": 560
+        },
+        {
+            "order_id": "KA-030019",
+            "order_date": "2026-03-23",
+            "sku": "KF-12",
+            "product": "Pickle combo",
+            "region": "Madurai",
+            "qty": 6,
+            "unit_price": 340
+        },
+        {
+            "order_id": "KA-030020",
+            "order_date": "2026-03-28",
+            "sku": "KF-01",
+            "product": "Filter coffee 500g",
+            "region": "Coimbatore",
+            "qty": 6,
+            "unit_price": 380
+        },
+        {
+            "order_id": "KA-030021",
+            "order_date": "2026-03-13",
+            "sku": "KF-12",
+            "product": "Pickle combo",
+            "region": "Coimbatore",
+            "qty": 6,
+            "unit_price": 340
+        },
+        {
+            "order_id": "KA-030022",
+            "order_date": "2026-03-28",
+            "sku": "KF-09",
+            "product": "Ghee 500ml",
+            "region": "Chennai",
+            "qty": 5,
+            "unit_price": 560
+        },
+        {
+            "order_id": "KA-030023",
+            "order_date": "2026-03-08",
+            "sku": "KF-01",
+            "product": "Filter coffee 500g",
+            "region": "Coimbatore",
+            "qty": 2,
+            "unit_price": 380
+        },
+        {
+            "order_id": "KA-030024",
+            "order_date": "2026-03-14",
+            "sku": "KF-01",
+            "product": "Filter coffee 500g",
+            "region": "Chennai",
+            "qty": 6,
+            "unit_price": 380
+        },
+        {
+            "order_id": "KA-030025",
+            "order_date": "2026-03-15",
+            "sku": "KF-01",
+            "product": "Filter coffee 500g",
+            "region": "Bengaluru",
+            "qty": 6,
+            "unit_price": 380
+        },
+        {
+            "order_id": "KA-030026",
+            "order_date": "2026-03-01",
+            "sku": "KF-07",
+            "product": "Rice flour 1kg",
+            "region": "Chennai",
+            "qty": 3,
+            "unit_price": 95
+        },
+        {
+            "order_id": "KA-030027",
+            "order_date": "2026-03-10",
+            "sku": "KF-01",
+            "product": "Filter coffee 500g",
+            "region": "Coimbatore",
+            "qty": 3,
+            "unit_price": 380
+        }
+    ]
+}

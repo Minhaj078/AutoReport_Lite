@@ -1,0 +1,51 @@
+OrderID;Date;ItemCode;ItemName;City;Units;Rate
+KA-010001;27-01-2026;KF-02;Masala chai 250g;Madurai;2;210,00
+KA-010002;18-01-2026;KF-12;Pickle combo;Chennai;4;340,00
+KA-010003;19-01-2026;KF-12;Pickle combo;Chennai;1;340,00
+KA-010004;05-01-2026;KF-09;Ghee 500ml;Madurai;2;560,00
+KA-010005;09-01-2026;KF-01;Filter coffee 500g;chennai;3;380,00
+KA-010006;15-01-2026;KF-02;Masala chai 250g;Coimbatore;3;210,00
+KA-010007;09-01-2026;KF-09;Ghee 500ml;Madurai;3;560,00
+KA-010008;16-01-2026;KF-01;Filter coffee 500g;Chennai;6;380,00
+KA-010009;02-01-2026;KF-12;Pickle combo;Coimbatore;2;340,00
+KA-010010;25-01-2026;KF-01;Filter coffee 500g;Chennai;1;380,00
+KA-010011;07-01-2026;KF-02;Masala chai 250g;Chennai;5;abc
+KA-010012;08-01-2026;KF-02;Masala chai 250g;Bengaluru;4;210,00
+KA-010013;19-01-2026;KF-01;Filter coffee 500g;Bengaluru;4;380,00
+KA-010014;25-01-2026;KF-07;Rice flour 1kg;Coimbatore;2;95,00
+KA-010015;20-01-2026;KF-12;Pickle combo;Chennai;2;340,00
+KA-010016;04-01-2026;KF-07;Rice flour 1kg;Chennai;3;95,00
+KA-010017;22-01-2026;KF-12;Pickle combo;Madurai;4;340,00
+KA-010018;03-01-2026;;Masala chai 250g;Bengaluru;1;210,00
+KA-010019;28-01-2026;KF-07;Rice flour 1kg;Chennai;5;95,00
+KA-010020;12-01-2026;KF-01;Filter coffee 500g;Madurai;6;380,00
+KA-010021;03-01-2026;KF-07;Rice flour 1kg;Coimbatore;1;95,00
+KA-010022;27-01-2026;KF-09;Ghee 500ml;Madurai;1;560,00
+KA-010023;12-01-2026;KF-09;Ghee 500ml;Madurai;6;560,00
+KA-010024;14-01-2026;KF-02;Masala chai 250g;Bengaluru;6;210,00
+KA-010025;21-01-2026;KF-12;Pickle combo;Coimbatore;5;340,00
+KA-010026;25-01-2026;KF-12;Pickle combo;Madurai;4;340,00
+KA-010027;27-01-2026;KF-09;Ghee 500ml;Coimbatore;3;560,00
+KA-010028;27-01-2026;KF-02;Masala chai 250g;Chennai;3;210,00
+KA-010029;08-01-2026;KF-09;Ghee 500ml;Madurai;5;560,00
+KA-010030;22-01-2026;KF-12;Pickle combo;Madurai;3;340,00
+KA-010031;16-01-2026;KF-01;Filter coffee 500g;Coimbatore;2;380,00
+KA-010032;07-01-2026;KF-09;Ghee 500ml;Coimbatore;3;560,00
+KA-010033;09-01-2026;KF-07;Rice flour 1kg;Coimbatore;5;95,00
+KA-010034;17-01-2026;KF-01;Filter coffee 500g;Bengaluru;1;380,00
+KA-010035;24-01-2026;KF-02;Masala chai 250g;Madurai;4;210,00
+KA-010036;25-01-2026;KF-12;Pickle combo;Bengaluru;6;340,00
+KA-010037;21-01-2026;KF-09;Ghee 500ml;Madurai;4;560,00
+KA-010038;03-01-2026;KF-01;Filter coffee 500g;Coimbatore;2;380,00
+KA-010039;23-01-2026;KF-09;Ghee 500ml;Bengaluru;3;560,00
+KA-010040;12-01-2026;KF-12;Pickle combo;Madurai;5;340,00
+KA-010041;12-01-2026;KF-12;Pickle combo;Madurai;6;340,00
+KA-010042;11-01-2026;KF-12;Pickle combo;Coimbatore;6;340,00
+KA-010043;09-01-2026;KF-09;Ghee 500ml;Coimbatore;3;560,00
+KA-010044;04-01-2026;KF-02;Masala chai 250g;Bengaluru;3;210,00
+KA-010045;24-01-2026;KF-01;Filter coffee 500g;Bengaluru;2;380,00
+KA-010046;24-01-2026;KF-02;Masala chai 250g;Madurai;3;210,00
+KA-010047;25-01-2026;KF-12;Pickle combo;Coimbatore;1;340,00
+KA-010048;10-01-2026;KF-02;Masala chai 250g;Bengaluru;3;210,00
+KA-010049;10-01-2026;KF-02;Masala chai 250g;Chennai;6;210,00
+KA-010050;05-01-2026;KF-12;Pickle combo;Coimbatore;1;340,00
